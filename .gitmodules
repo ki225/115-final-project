@@ -1,0 +1,3 @@
+[submodule "group02"]
+	path = group02
+	url = https://github.com/ki225/free5gc-ab-ha.git
